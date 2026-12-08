@@ -1,0 +1,9 @@
+SQLite version 3.53.4 2026-07-24 19:02:57
+Enter ".help" for usage hints.
+Connected to a [1mtransient in-memory database[0m.
+Use ".open FILENAME" to reopen on a persistent database.
+[?2004hsqlite> ^C[?2004l[?2004h[C[C[C[C[C[C[C[C^C[?2004lSQLite version 3.54.1 2026-10-16 14:45:20
+Enter ".help" for usage hints.
+Connected to a [1;36m[3mtransient in-memory database[0m.
+Use ".open FILENAME" to reopen on a persistent database.
+[1;32mSQLite-3.54 [1;36m[3mmemory[0m-> 

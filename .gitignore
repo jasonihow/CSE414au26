@@ -20,3 +20,9 @@ env/
 *.whl
 dist/
 build/
+
+*.db
+*.sqlite3
+*.zip
+__pycache__/
+*.pyc
